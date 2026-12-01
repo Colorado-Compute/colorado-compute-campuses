@@ -19,8 +19,8 @@ flowchart LR
 |---|---|---|---|---|---|
 | **1. Personal computer** | Local Desk | Wall socket | Takes a little / Neutral | Today | Open weights locally |
 | **2. Data center** | Commercial Grid | Grid + Protect rules | Takes / Takes | Today | Zero potable water + new renewables |
-| **3. Solar computer** | **Solar Compute Campus** | Sunlight + BESS + VNEM | Neutral / Neutral | **Vision (2027+)** | [`campuses/solar/blueprint.md`](campuses/solar/blueprint.md) |
-| **4. Planetary computer** | **Geothermal Compute Campus** | Geothermal earth heat | **Gives back / Gives back** | **Vision (2029+)** | [`campuses/geothermal/blueprint.md`](campuses/geothermal/blueprint.md) |
+| **3. Solar computer** | **Solar Compute Campus** | Sunlight + BESS + VNEM | Neutral / Neutral | **Vision (2027+)** | [`campuses/solar/blueprint.md`](campuses/solar/blueprint.md) · [`PUC 26AL-0137E / 26R-0295E Kit`](campuses/solar/puc_26AL_0137E_and_26R_0295E_comment_template.md) |
+| **4. Planetary computer** | **Geothermal Compute Campus** | Geothermal earth heat | **Gives back / Gives back** | **Vision (2029+)** | [`campuses/geothermal/blueprint.md`](campuses/geothermal/blueprint.md) · [`GETCO Dec 31 Checklist`](campuses/geothermal/getco_2026_checklist.md) |
 | **5. Star computer** | **Star Compute Campus** | Fusion | **Gives plenty / Gives plenty** | **Horizon (2030s+)** | [`campuses/star-fusion/blueprint.md`](campuses/star-fusion/blueprint.md) |
 
 ## Shared Standards & Visual Media
