@@ -1,0 +1,4 @@
+title = "Colorado Compute Campuses gitleaks config"
+
+[extend]
+useDefault = true

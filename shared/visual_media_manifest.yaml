@@ -1,0 +1,33 @@
+palette:
+  sister_system: "State of Colorado (aligned with Colorado Startups brand v4.5.0)"
+  state_blue: "#001970"
+  state_yellow: "#FFD100"
+  state_red: "#C3002F"
+  mountain_teal: "#35647E"
+  night: "#000A33"
+
+media_pipeline:
+  meshy_3d:
+    note: "Requires explicit credit-cost confirmation before paid generation calls."
+    assets:
+      - id: "solar-campus-3d"
+        format: ["glb", "usdz"]
+        subject: "Solar Compute Campus with PV canopies, sodium-ion BESS containers, dry coolers, and open university courtyard"
+      - id: "geothermal-campus-3d"
+        format: ["glb", "usdz"]
+        subject: "Planetary Geothermal Campus returning thermal pipes and power lines to adjacent Colorado town"
+      - id: "star-campus-3d"
+        format: ["glb", "usdz"]
+        subject: "Star Fusion Horizon Campus research dome and grid-export substation"
+  fibo_2_0:
+    note: "Structured JSON prompts locked to State sister palette and original Gnome/Outpost lore."
+    scenes:
+      - "solar-campus-hero"
+      - "geothermal-hall-cutaway"
+      - "star-works-horizon"
+  ltxv_2_5:
+    note: "Short 10-15s MP4/WebM campus flythrough loops."
+    clips:
+      - "solar-campus-flythrough.mp4"
+      - "geothermal-community-loop.mp4"
+      - "star-horizon-preview.mp4"

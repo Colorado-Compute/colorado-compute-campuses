@@ -1,0 +1,4 @@
+scenario,total_usd_millions,target_usd_millions,state_general_fund_usd_millions,local_match_usd_millions,vendor_bid_discount_usd_millions,notes
+low,38.25,38.25,0.0,1.0,10.0,Starter modular GPU pod plus BTM solar and sodium-ion BESS
+base,56.0,64.8,0.0,1.0,20.0,Canonical Oct 5 Campus Nodes capital stack with federal elective-pay credits
+high,93.0,93.0,0.0,2.5,30.0,Multi-campus Front Range network across Boulder Golden Denver Fort Collins Colorado Springs
